@@ -3,7 +3,7 @@
 **An iOS app that scores every drive and tells new drivers exactly what to work on.**
 Live on the App Store since August 2026.
 
-[<img src="https://tools.applemarketingtools.com/api/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" height="44">](https://apps.apple.com/us/app/drive-ai-driving-coach/id6760790937)
+**[Download on the App Store →](https://apps.apple.com/us/app/drive-ai-driving-coach/id6760790937)**
 
 <p>
   <img src="screenshots/home.png" width="16%">
